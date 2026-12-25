@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">My Information</string>
+    <string name="full_name">Konovalov Konstantin Mihaylovich</string>
+    <string name="title">About me</string>
+    <string name="phone">+7 951 598 53 80</string>
+    <string name="social">https://vk.ru/id568234428</string>
+    <string name="email">H1dra5@yandex.ru</string>
+</resources>
